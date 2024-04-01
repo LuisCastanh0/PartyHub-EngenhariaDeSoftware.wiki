@@ -1,8 +1,12 @@
-# ENGENHARIA DE SOFTWARE
+# Equipe
 
-Grupo:
 
-- Eduardo Marui de Camargo - 10400734
-- Enzo Bernal de Matos - 10402685
-- Julian de Campos Teixeira - 10400765
-- Luis Gustavo Aguirre Castanho - 10401017
+## Eduardo Marui de Camargo - RA: 10400734
+
+## Enzo Bernal de Matos - RA: 10402685
+
+## Julian de Campos Teixeira - RA: 10400765
+
+## Luis Gustavo Aguirre Castanho - RA: 10401017
+
+Estudante de Ciência da Computação na UPM, interessado em aprender e desenvolver minhas habilidades. Atualmente sou Trainee de Tecnologia na EJEM e estou sempre em busca de novas oportunidades.
