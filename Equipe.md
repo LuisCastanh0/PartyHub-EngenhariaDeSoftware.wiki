@@ -1,6 +1,3 @@
-# Equipe
-
-
 ## Eduardo Marui de Camargo - RA: 10400734
 
 ## Enzo Bernal de Matos - RA: 10402685
