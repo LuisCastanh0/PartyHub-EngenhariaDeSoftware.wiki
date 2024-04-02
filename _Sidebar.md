@@ -6,6 +6,6 @@
 
 ## 
 
-- [Atividades de Negócio](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Fluxo-Atividades-de-Negocio)
-- [Fluxo das atividades de negócio](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Entrada-e-sa%C3%ADda)  
+- [Atividades de Negócio](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Lista-de-Atividades-de-Negocio)
+- [Fluxo das atividades de negócio](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Fluxo-Atividades-de-Negocio)  
 
