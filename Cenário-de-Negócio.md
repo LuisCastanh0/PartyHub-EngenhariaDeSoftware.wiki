@@ -10,6 +10,7 @@
 
 ## Dono do Local
   - Faz o cadastro na plataforma, informando dados pessoais e as propriedades para aluguel;
+  - Faz o anúncio da propriedade; 
   - Informa, local, datas disponíveis, valores e capacidade;
   - Entra em contato com o cliente;
   - Retira propriedades dos anúncios;
