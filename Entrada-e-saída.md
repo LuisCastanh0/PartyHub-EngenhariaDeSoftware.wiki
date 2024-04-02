@@ -6,3 +6,8 @@
 
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144359181/ea5f2025-c01c-461b-b3fd-08bd750e3874)
 
+## Cadastro da Propriedade
+
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144359181/788bc761-b9c9-4580-b67c-ea806c33e409)
+
+
