@@ -10,10 +10,10 @@
 
 ## Dono do Local
   - Faz o cadastro na plataforma, informando dados pessoais;
-  - Faz o anúncio da propriedade; 
+  - Faz o cadastro da propriedade; 
   - Informa, local, datas disponíveis, valores e capacidade;
   - Entra em contato com o cliente;
-  - Retira propriedades dos anúncios;
+  - Retira propriedades cadastradas;
 
 ## Partyhub
   - Notifica ambas as partes a cerca do aluguel;
