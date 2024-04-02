@@ -13,7 +13,7 @@
   - Faz o cadastro da propriedade; 
   - Informa, local, datas disponíveis, valores e capacidade;
   - Entra em contato com o cliente;
-  - Retira propriedades cadastradas;
+  - Remove propriedades cadastradas;
 
 ## Partyhub
   - Notifica ambas as partes a cerca do aluguel;
