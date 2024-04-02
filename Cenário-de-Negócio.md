@@ -18,5 +18,6 @@
 ## Partyhub
   - Notifica ambas as partes a cerca do aluguel;
   - Valida informações do cliente e do proprietário;
+  - Exibe propriedades disponíveis;
   - Ofereçe suporte à ambas as partes;
   - Ofereçe proteção contra fraudes;
