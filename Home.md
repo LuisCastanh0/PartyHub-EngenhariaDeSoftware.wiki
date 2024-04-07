@@ -1,3 +1,8 @@
+
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/a51f5c72-23d5-45a9-8d29-d4a0040d80b4)
+
+
+
 - 💪[Equipe](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Equipe)
 - 📖[Descrição](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/PartyHub-(Descri%C3%A7%C3%A3o))
 
