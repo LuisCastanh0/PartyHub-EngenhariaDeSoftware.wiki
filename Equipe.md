@@ -1,5 +1,7 @@
 ## Eduardo Marui de Camargo - RA: 10400734
 
+Estudante de Ciência da Computação na UPM, sempre buscando evoluir e me aprimorar. Atualmente estou buscando estagiando na área de desenvolvimento de software na Apex Capital.
+
 ## Enzo Bernal de Matos - RA: 10402685
 
 ## Julian de Campos Teixeira - RA: 10400765
