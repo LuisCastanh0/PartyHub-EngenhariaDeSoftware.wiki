@@ -4,6 +4,8 @@ Estudante de Ciência da Computação na UPM, sempre buscando evoluir e me aprim
 
 ## Enzo Bernal de Matos - RA: 10402685
 
+Estudante de Ciência da Computação na UPM, aprimorando habilidades e adquirindo novos conhecimentos sempre que possível, buscando estágio na área de tecnologia, voltada para programação, porém, aberto para outras oportunidades e especificações.
+
 ## Julian de Campos Teixeira - RA: 10400765
 
 Estudante de Ciência da Computação na UPM, sempre buscando evoluir e me aprimorar. Atualmente estou buscando estágio na área de tecnologia, aceito indicações!
