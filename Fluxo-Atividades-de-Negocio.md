@@ -14,6 +14,15 @@
 
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144359181/0abd22fb-0011-4993-8692-62c4ff634fad)
 
+## Cancelamento (Via Cliente)
+
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/e59d2e86-28e4-4127-89ca-ffb3347ddddc)
+
+## Cancelamento (Via Proprietário)
+
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/03da0604-9b6a-4a40-bee0-3b1306d24d1f)
+
+
 
 
 
