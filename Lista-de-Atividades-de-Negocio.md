@@ -4,7 +4,7 @@
   - Consulta informações sobre uma propriedade;
   - Aluga local desejado;
   - Entra em contato com o dono do local, caso haja dúvidas ou conforme necessidade;
-  - Cancela o aluguel;
+  - Cancela o aluguel, até 48 horas antes da data reservada;
   - Avalia a propriedade alugada;
 
 
@@ -13,8 +13,8 @@
   - Faz o cadastro da propriedade; 
   - Atualiza dados da propriedade (local, datas disponíveis, valores e capacidade);
   - Entra em contato com o cliente;
-  - Cancela aluguel;
-  - Realiza check-in e check-out;
+  - Cancela aluguel, desde que apresente justificativa válida;
+  - Atualiza status (check-in/check-out);
   - Remove propriedades cadastradas;
   - Avalia o cliente;
 
@@ -23,4 +23,5 @@
   - Valida informações do cliente e do proprietário;
   - Exibe propriedades disponíveis;
   - Ofereçe suporte à ambas as partes;
+  - Atua como intermediário nas transações Cliente - Proprietário;
   - Ofereçe proteção contra fraudes;
