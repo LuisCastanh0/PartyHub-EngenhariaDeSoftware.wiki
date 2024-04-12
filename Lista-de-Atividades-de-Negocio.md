@@ -1,19 +1,22 @@
 ## Cliente
   - Faz o cadastro na plataforma, informando dados pessoais e localização;
   - Busca por locais para organizar festas, eventos e cerimônias;
-  - Informa o periodo que deseja alugar o espaço;
-  - Informa a quantidade de pessoas que utilizarão o espaço;
+  - Consulta informações sobre uma propriedade;
   - Aluga local desejado;
   - Entra em contato com o dono do local, caso haja dúvidas ou conforme necessidade;
-  - Consulta informações sobre o aluguel;
-  - Realiza o cancelamento do aluguel;
+  - Cancela o aluguel;
+  - Avalia a propriedade alugada;
+
 
 ## Proprietário
   - Faz o cadastro na plataforma, informando dados pessoais;
   - Faz o cadastro da propriedade; 
-  - Informa local, datas disponíveis, valores e capacidade;
+  - Atualiza dados da propriedade (local, datas disponíveis, valores e capacidade);
   - Entra em contato com o cliente;
+  - Cancela aluguel;
+  - Realiza check-in e check-out;
   - Remove propriedades cadastradas;
+  - Avalia o cliente;
 
 ## Partyhub
   - Notifica ambas as partes a cerca do aluguel;
