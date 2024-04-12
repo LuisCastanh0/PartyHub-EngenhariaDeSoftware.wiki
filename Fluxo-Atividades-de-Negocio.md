@@ -12,7 +12,7 @@
 
 ## Aluguel de Propriedade
 
-![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144359181/0abd22fb-0011-4993-8692-62c4ff634fad)
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/b42deb9b-c838-4d89-bee4-318c39ef0a27)
 
 ## Cancelamento (Via Cliente)
 
