@@ -22,6 +22,11 @@
 
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/03da0604-9b6a-4a40-bee0-3b1306d24d1f)
 
+## Avaliação da propriedade
+
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/08801b7f-18a9-4605-ad23-51d78df94000)
+
+## Avaliação do cliente
 
 
 
