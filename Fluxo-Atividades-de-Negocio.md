@@ -28,6 +28,8 @@
 
 ## Avaliação do cliente
 
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144359181/4a087c85-0edc-4cc2-b910-610153c8f647)
+
 
 
 
