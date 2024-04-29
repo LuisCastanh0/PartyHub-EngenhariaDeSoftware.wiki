@@ -17,6 +17,7 @@
   - Atualiza status (check-in/check-out);
   - Remove propriedades cadastradas;
   - Avalia o cliente;
+  - Atualizar disponibilidade da propriedade.
 
 ## Partyhub
   - Notifica ambas as partes a cerca do aluguel;
@@ -25,3 +26,4 @@
   - Ofereçe suporte à ambas as partes;
   - Atua como intermediário nas transações Cliente - Proprietário;
   - Ofereçe proteção contra fraudes;
+  - Gerenciamento da diponibilidade das propriedades.
