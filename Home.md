@@ -1,5 +1,5 @@
 
-![LogoPartyHub](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/e171b5f0-d09c-4a21-bb84-bbe08a323f46)
+![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/af11cd60-174a-4c00-9f32-037898bc5a8b)
 
 ## 🏚️[Menu](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Menu)
 
