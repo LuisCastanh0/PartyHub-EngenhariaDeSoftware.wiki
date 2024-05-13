@@ -12,3 +12,7 @@ Entrega 1
 
 ##
 Entrega 2
+- [Fluxo aluguel de propriedade](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Fluxo-Aluguel-de-propriedade)
+- [Fluxo cancelamento pelo usuário] (https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Fluxo-Cancelamento-(Usu%C3%A1rio))
+- [Fluxo cancelamento pelo proprietário](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Fluxo-Cancelamento-(Propriet%C3%A1rio))
+- [Fluxo gerenciar alugueis](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Fluxo-Gerenciar-Alugueis)
