@@ -7,3 +7,10 @@
 ## Página de Pagamento
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/378d9fc7-3f33-4a25-8ee0-a1ad27f7ce7f)
 
+
+## Vídeo Fluxo Aluguel de Propriedade
+
+https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/7f8f6725-bfde-49b6-83c9-0e15b9103a38
+
+
+
