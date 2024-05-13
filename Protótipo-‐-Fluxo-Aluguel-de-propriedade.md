@@ -1,9 +1,9 @@
-# Página Inicial
+## Página Inicial
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/77c106ec-e1b6-4305-9102-ab5d9e1c6cef)
 
-# Página da Propriedade
+## Página da Propriedade
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/99e8966c-a6dd-4161-bc2e-9493f903dfac)
 
-# Página de Pagamento
+## Página de Pagamento
 ![image](https://github.com/LuisCastanh0/EngenhariaDeSoftware/assets/144508430/378d9fc7-3f33-4a25-8ee0-a1ad27f7ce7f)
 
