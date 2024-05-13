@@ -12,7 +12,3 @@ Entrega 1
 
 ##
 Entrega 2
-- [Protótipo Home](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Home)
-- [Protótipo Filtro de Busca](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Filtro-de-Busca)
-- [Protótipo Aluguel](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Aluguel)
-- [Protótipo Pagamento](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Pagamento)
