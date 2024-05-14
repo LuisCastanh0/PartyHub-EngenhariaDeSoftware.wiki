@@ -23,12 +23,14 @@
     - Na tela de login, acesse a opção "Entrar como anunciante". Na página inicial do anunciante, logo no ínicio, clique no botão "Anunciar". Preencha as informações solicitadas e envie os documentos requeridos. Após uma avaliação do PartyHub, seu espaço será anunciado e aparecerá na página "Meus espaços".
   * Quero editar uma informação de alguma propriedade, como proceder?
     - Seja a descrição, as regras da sua propriedade, capacidade, informações específicas ou datas disponíveis, é possível edita-las na página inicial ao entrar como anunciante. Basta selecionar a propriedade desejada e clicar no botão "Editar". Uma página para editar os dados da propriedade aparecerá, e basta atualizar o que deseja. 
+    - Para melhor visualização do processo, acesse [aqui](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Fluxo-Gerenciar-Alugueis).
   * Quero parar de alugar uma propriedade.
     - Basta seguir o mesmo processo para editar uma propriedade, mas ao invés de clicar no botão "Editar", clique em "Desativar". 
     - Atenção! As reservas já feitas em sua propriedade não são canceladas com essa opção. Ela somente impede novas reservas.
   * E como cancelo uma reserva específica em minha propriedade?
     - Para cancelar uma reserva específica, acesse a propriedade desejada (basta clicar nela na página do anunciante). Ao acessar, todas as reservas feitas na sua propriedade aparecem com suas informações respectivas. É só escolher a reserva que desejar e apertar no botão "Cancelar". 
-   - Atenção! Ao cancelar uma reserva, o valor da taxa de serviço do PartyHub pago na reserva pelo usuário será cobrado. O usuário receberá um reembolso total.
+     - Atenção! Ao cancelar uma reserva, o valor da taxa de serviço do PartyHub pago na reserva pelo usuário será cobrado. O usuário receberá um reembolso total.
+     - Para melhor visualização do processo, acesse [aqui](https://github.com/LuisCastanh0/EngenhariaDeSoftware/wiki/Prot%C3%B3tipo-%E2%80%90-Fluxo-Cancelamento-(Propriet%C3%A1rio)).
 
 
 
